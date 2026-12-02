@@ -52,7 +52,7 @@
     "name": "Fortnite",
     "logo": "",
     "native": false,
-    "status": "Denied",
+    "status": "Supported",
     "reference": "",
     "anticheats": [
       "Easy Anti-Cheat"
@@ -61,6 +61,14 @@
       [
         "Works on Xbox-Cloud",
         "https://news.xbox.com/en-us/2022/05/05/play-fortnite-with-xbox-cloud-gaming-for-free/"
+      ],
+      [
+        "Beta. Install through the Epic Games Launcher. Requires Secure Boot, TPM 2.0 and other security settings, so some setup may be needed",
+        "https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/"
+      ],
+      [
+        "Tournaments are not available on Linux. Steam Deck and Steam Machine are not supported",
+        "https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/"
       ]
     ],
     "updates": [
@@ -83,6 +91,11 @@
         "name": "Removed BattlEye",
         "date": "Jun 11, 2024, 5:34 PM GMT+1",
         "reference": "https://x.com/ShiinaBR/status/1800567329870537171"
+      },
+      {
+        "name": "Playable on Linux in beta with Easy Anti-Cheat Linux v2",
+        "date": "Dec 2, 2026, 00:00 UTC",
+        "reference": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta"
       }
     ],
     "storeIds": {
@@ -92,7 +105,7 @@
       }
     },
     "slug": "fortnite",
-    "dateChanged": "2024-10-04T17:23:46.000Z"
+    "dateChanged": "2026-12-02T19:45:00.000Z"
   },
   {
     "url": "",
