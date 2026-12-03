@@ -53,14 +53,14 @@
     "logo": "",
     "native": false,
     "status": "Running",
-    "reference": "Requires Secure & Measured Boot, Linux 7.3+, TPM 2.0, IOMMU, Kernel Lockdown Integrity Mode, AVX512F capable CPU. Dedicated Steam Deck & Steam Frame (no-PC mode) unsupported.",
+    "reference": "",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
     "notes": [
       [
-        "Works on Xbox-Cloud",
-        "https://news.xbox.com/en-us/2022/05/05/play-fortnite-with-xbox-cloud-gaming-for-free/"
+        "Requires Secure & Measured Boot, Linux 7.3+, TPM 2.0, IOMMU, Kernel Lockdown Integrity Mode, AVX512F capable CPU. Dedicated Steam Deck & Steam Frame (no-PC mode) unsupported.",
+        "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta"
       ]
     ],
     "updates": [
