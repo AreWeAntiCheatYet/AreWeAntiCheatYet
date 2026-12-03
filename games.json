@@ -52,8 +52,8 @@
     "name": "Fortnite",
     "logo": "",
     "native": false,
-    "status": "Denied",
-    "reference": "",
+    "status": "Running",
+    "reference": "Requires Secure & Measured Boot, Linux 7.3+, TPM 2.0, IOMMU, Kernel Lockdown Integrity Mode, AVX512F capable CPU. Dedicated Steam Deck & Steam Frame (no-PC mode) unsupported.",
     "anticheats": [
       "Easy Anti-Cheat"
     ],
@@ -92,7 +92,7 @@
       }
     },
     "slug": "fortnite",
-    "dateChanged": "2024-10-04T17:23:46.000Z"
+    "dateChanged": "2026-12-03T02:13:03.0000000-05:00"
   },
   {
     "url": "",
