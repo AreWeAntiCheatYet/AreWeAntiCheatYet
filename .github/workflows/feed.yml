@@ -8,25 +8,25 @@ on:
 name: Update RSS-Feed
 jobs:
   rss-feed:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
 
     steps:
       - name: 📦 Checkout Current
-        uses: actions/checkout@v4.0.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: current
           token: ${{ secrets.GH_TOKEN }}
 
       - name: 📦 Checkout Previous
-        uses: actions/checkout@v4.0.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: previous
           ref: ${{ github.event.before }}
 
       - name: 🚧 Setup Node
-        uses: actions/setup-node@v4.0.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 18.13.0
+          node-version: 26.14.0
 
       - name: 🤖 Setup Project
         run: 'cd current && yarn'
@@ -34,7 +34,7 @@ jobs:
       - name: 📝 Generate RSS-Feed
         run: 'cd current && yarn gen-rss ../previous/games.json'
 
-      - uses: EndBug/add-and-commit@v9.1.4
+      - uses: EndBug/add-and-commit@cc9c08ba6c8df3b93a8f2db63e89b98368ae2ae8 # v11.1.1
         with:
           push: true
           cwd: './current'
