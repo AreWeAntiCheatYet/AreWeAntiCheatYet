@@ -1,6 +1,6 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "enabled": false,
+    "enabled": true,
     "vulnerabilityAlerts": {
         "enabled": true,
         "groupName": null,
@@ -28,10 +28,18 @@
             "Change": "All locks refreshed"
         }
     },
+	"rangeStrategy": "update-lockfile",
     "automerge": false,
+	"commitMessagePrefix": "node: ",
+	"separateMajorMinor": true,
+	"separateMultipleMajor": true,
     "separateMinorPatch": true,
-    "prConcurrentLimit": 15,
-    "prHourlyLimit": 5,
+	"separateMultipleMinor": true,
+	"preferLesserMinor": true,
+	"preferLesserPatch": true,
+	"branchConcurrentLimit": 30,
+    "prConcurrentLimit": 30,
+    "prHourlyLimit": 15,
     "npm": {
         "enabled": true,
         "minimumReleaseAge": "14 days"
