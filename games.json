@@ -22014,7 +22014,7 @@
     "name": "Forefront",
     "logo": "",
     "native": false,
-    "status": "Denied",
+    "status": "Supported",
     "reference": "",
     "anticheats": [
       "Easy Anti-Cheat"
@@ -22022,7 +22022,7 @@
     "updates": [],
     "notes": [
       [
-        "Same developers of Breachers, they do not believe enabling support would give the same security as Windows",
+        "Developers added Linux support around the time of the launch of the Steam Frame",
         null
       ]
     ],
