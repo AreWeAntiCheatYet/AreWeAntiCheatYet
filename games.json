@@ -9138,23 +9138,38 @@
     "dateChanged": "2024-08-16T04:30:45.890Z"
   },
   {
-    "url": "",
+    "url": "https://miscreatedgame.com/",
     "slug": "miscreated",
     "name": "Miscreated",
     "logo": "",
     "native": false,
-    "status": "Broken",
+    "status": "Supported",
     "reference": "",
     "anticheats": [
       "VAC",
       "Easy Anti-Cheat"
     ],
-    "updates": [],
-    "notes": [],
+    "updates": [
+      {
+        "name": "Easy Anti-Cheat reintegrated via EOS with Proton support (Update 1.2.7)",
+        "date": "Jun 20, 2026, 1:04 PM UTC",
+        "reference": "https://store.steampowered.com/news/app/299740/view/1835871199309334"
+      }
+    ],
+    "notes": [
+      [
+        "Performance on AMD GPUs is generally poor. This also happens on Windows and is not a Linux/Proton-specific issue.",
+        null
+      ],
+      [
+        "Full release notes for the EOS Easy Anti-Cheat reintegration",
+        "https://miscreatedgame.com/patchnotes/"
+      ]
+    ],
     "storeIds": {
       "steam": "299740"
     },
-    "dateChanged": "2024-08-16T04:30:45.891Z"
+    "dateChanged": "2026-06-20T13:04:03.000Z"
   },
   {
     "url": "",
