@@ -90,6 +90,7 @@ export function getLogo(anticheat: string) {
     ['punkbuster', 'punkbuster.webp'],
     ['vac', 'vac.webp'],
     ['xign', 'xigncode3.webp'],
+	['uncheater', 'xigncode3.webp'],
     ['treyarch', 'treyarch.webp'],
     ['arbiter', 'arbiter.webp'],
     ['nprotect g', 'nprotect.webp'],
