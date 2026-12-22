@@ -12,16 +12,16 @@ on:
 name: Deploy to Github-Pages
 jobs:
   deploy:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
 
     steps:
       - name: 📦 Checkout
-        uses: actions/checkout@v4.0.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: 🚧 Setup Node
-        uses: actions/setup-node@v4.0.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 18.13.0
+          node-version: 26.14.0
 
       - name: 🤖 Setup Project
         run: 'yarn'
@@ -36,7 +36,7 @@ jobs:
           touch out/.nojekyll
 
       - name: 🎉 Deploy
-        uses: peaceiris/actions-gh-pages@v4.0.0
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           github_token: ${{ secrets.GH_TOKEN }}
           publish_dir: ./out
